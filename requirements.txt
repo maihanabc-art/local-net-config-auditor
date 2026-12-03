@@ -1,0 +1,3 @@
+# Runtime uses Python standard-library modules only.
+# Install pytest for development/testing:
+pytest>=8.0

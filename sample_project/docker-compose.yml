@@ -1,0 +1,10 @@
+# Demonstration only: the wildcard host binding should be reviewed.
+services:
+  web:
+    image: nginx:stable
+    ports:
+      - "0.0.0.0:8080:80"
+  database:
+    image: postgres:16
+    ports:
+      - "5432:5432"
